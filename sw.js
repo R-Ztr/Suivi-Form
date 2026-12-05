@@ -1,7 +1,7 @@
 // Suivi Forme — service worker : l'appli s'ouvre même sans réseau (salle de sport).
 // Stratégie : réseau d'abord (pour recevoir les mises à jour), cache en secours.
-const CACHE = 'suivi-forme-v22';
-const SHELL = ['./', 'index.html', 'styles.css?v=22', 'app.js?v=22', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'suivi-forme-v23';
+const SHELL = ['./', 'index.html', 'styles.css?v=23', 'app.js?v=23', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

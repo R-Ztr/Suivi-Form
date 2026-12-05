@@ -667,3 +667,14 @@ input:focus,select:focus,textarea:focus{
 #rest .rest-t span{display:flex;align-items:baseline;gap:8px;white-space:nowrap}#rest .rest-t button{white-space:nowrap;padding:6px 4px}
 .workout-set-row .workout-set-field>span{display:block!important;position:static!important;width:auto!important;height:auto!important;clip:auto!important;overflow:visible!important;text-align:center}
 .workout-set-row+.workout-set-row .workout-set-field>span{display:none!important}
+
+/* V23 — stagnation, courbe par exercice, ajustement calories */
+.ex-name-btn{border:0;background:none;color:inherit;font:inherit;padding:0;cursor:pointer;text-align:left}.ex-name-btn span{font-size:.8em;opacity:.7}
+.pr-tip.stall{background:#ffb65c12;border-color:#ffb65c55}.pr-tip.stall b{color:#ffb65c}.pr-tip.stall button{background:#ffb65c;color:#1e1404}
+#exchart{position:fixed;inset:0;z-index:15;background:#000b;display:flex;align-items:flex-end;justify-content:center}
+.exchart-box{width:min(100%,640px);max-height:88vh;overflow:auto;background:var(--surface-1);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+.exchart-box .card{background:transparent;border:0;padding:14px 0 0;margin:0}.exchart-stats{margin:12px 0 4px}
+@media(min-width:700px){#exchart{align-items:center}.exchart-box{border-radius:20px}}
+.wk-tile.warn-t b{color:#ffb65c}
+.wk-stall{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.wk-stall>b{font-size:14px}
+.cal-adj{margin-top:14px;padding:13px;border:1px solid var(--line);border-radius:13px;background:var(--surface-2)}.cal-adj.act{border-color:#c5ff4a45;background:#c5ff4a0a}.cal-adj p{margin:8px 0 0;font-size:13.5px}.cal-adj .p{width:100%;margin-top:10px}
