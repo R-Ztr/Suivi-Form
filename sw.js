@@ -1,8 +1,8 @@
 // Suivi Forme — service worker : l'appli s'ouvre même sans réseau (salle de sport).
 // Stratégie : réseau d'abord (pour recevoir les mises à jour), mais si le réseau
 // ne répond pas en 2,5 s (mauvaise couverture), on sert tout de suite la copie en cache.
-const CACHE = 'suivi-forme-v24';
-const SHELL = ['./', 'index.html', 'styles.css?v=24', 'app.js?v=24', 'manifest.webmanifest?v=24', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const CACHE = 'suivi-forme-v25';
+const SHELL = ['./', 'index.html', 'styles.css?v=25', 'app.js?v=25', 'manifest.webmanifest?v=25', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const TIMEOUT = 2500;
 
 self.addEventListener('install', e => {
