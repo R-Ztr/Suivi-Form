@@ -697,3 +697,4 @@ input:focus,select:focus,textarea:focus{
 @media(max-width:380px){.vol-row{grid-template-columns:78px 1fr 24px}}
 .comp-grid .wk-tile b small{display:inline}
 .cg-up{color:var(--b)}.cg-down{color:var(--k)}
+.gym-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 4px;font-size:13px}.gym-chips .meal-slot-chip{padding:8px 13px;border-radius:99px}
