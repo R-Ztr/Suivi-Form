@@ -238,41 +238,53 @@ function vPPLProgram(){
 }
 
 const UPPER_LOWER_ROUTINES={
- 'UPPER A':{label:'Upper A',focus:'Pectoraux · dos · épaules · bras',exercises:[
+ 'UPPER A':{label:'Upper A · complet',focus:'Pectoraux · dos (largeur + épaisseur) · deltoïdes avant, moyen et arrière · biceps · triceps · trapèzes · avant-bras',exercises:[
   {name:'Chest press convergente',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
-  {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:3,reps:10,min:8,max:12},
+  {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:2,reps:10,min:8,max:12},
   {name:'Rowing convergent',group:'Dos',sets:2,reps:10,min:8,max:12},
   {name:'Développé épaules machine',group:'Épaules',sets:2,reps:10,min:8,max:12},
-  {name:'Élévations latérales machine',group:'Épaules',sets:2,reps:12,min:12,max:15},
-  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:12,min:12,max:15},
-  {name:'Curl biceps machine',group:'Biceps',sets:2,reps:12,min:10,max:15},
-  {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15}
+  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Curl barre EZ',group:'Biceps',sets:2,reps:10,min:8,max:12},
+  {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15},
+  {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
+  {name:'Farmer walk',group:'Avant-bras',sets:2,reps:30,min:20,max:40}
  ]},
- 'LOWER A':{label:'Lower A',focus:'Quadriceps · ischios · fessiers · mollets · abdos',exercises:[
-  {name:'Presse à cuisses',group:'Quadriceps',sets:3,reps:10,min:10,max:12},
+ 'LOWER A':{label:'Lower A · complet',focus:'Quadriceps · ischios · fessiers · adducteurs · abducteurs · mollets · abdominaux · lombaires',exercises:[
+  {name:'Presse à cuisses',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
   {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
   {name:'Leg curl assis',group:'Ischios',sets:3,reps:12,min:10,max:15},
-  {name:'Hip thrust machine',group:'Fessiers',sets:2,reps:10,min:8,max:12},
-  {name:'Mollets debout machine',group:'Mollets',sets:2,reps:15,min:12,max:20},
-  {name:'Crunch machine',group:'Abdos',sets:2,reps:12,min:12,max:15}
+  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:2,reps:10,min:8,max:12},
+  {name:'Hip thrust',group:'Fessiers',sets:2,reps:10,min:8,max:12},
+  {name:'Adducteurs machine',group:'Fessiers',sets:2,reps:15,min:12,max:20},
+  {name:'Abducteurs machine',group:'Fessiers',sets:2,reps:15,min:12,max:20},
+  {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
+  {name:'Crunch machine',group:'Abdos',sets:2,reps:15,min:12,max:20},
+  {name:'Hyperextensions',group:'Lombaires',sets:2,reps:12,min:10,max:15}
  ]},
- 'UPPER B':{label:'Upper B',focus:'Haut du corps · angles et variantes complémentaires',exercises:[
+ 'UPPER B':{label:'Upper B · complet',focus:'Pectoraux · dos (angles complémentaires) · deltoïdes avant, moyen et arrière · biceps · triceps · trapèzes · avant-bras',exercises:[
   {name:'Développé incliné machine',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
-  {name:'Tirage vertical divergent (2 poignées)',group:'Dos',sets:2,reps:10,min:8,max:12},
-  {name:'Rowing assis machine',group:'Dos',sets:3,reps:10,min:8,max:12},
-  {name:'Élévations latérales machine',group:'Épaules',sets:2,reps:12,min:12,max:15},
   {name:'Pec deck / Butterfly',group:'Pectoraux',sets:2,reps:12,min:10,max:15},
+  {name:'Tirage vertical divergent (2 poignées)',group:'Dos',sets:2,reps:10,min:8,max:12},
+  {name:'Rowing assis machine',group:'Dos',sets:2,reps:10,min:8,max:12},
+  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
   {name:'Curl pupitre machine',group:'Biceps',sets:2,reps:12,min:10,max:15},
-  {name:'Dips assistés machine',group:'Triceps',sets:2,reps:12,min:10,max:15}
+  {name:'Extension corde',group:'Triceps',sets:2,reps:12,min:10,max:15},
+  {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
+  {name:'Curl poignets haltère',group:'Avant-bras',sets:2,reps:15,min:12,max:20}
  ]},
- 'LOWER B':{label:'Lower B',focus:'Quadriceps · chaîne postérieure · hanches · mollets',exercises:[
+ 'LOWER B':{label:'Lower B · complet',focus:'Quadriceps · ischios · fessiers · adducteurs · abducteurs · mollets · abdominaux · lombaires',exercises:[
   {name:'Hack squat',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
+  {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
   {name:'Leg curl allongé',group:'Ischios',sets:3,reps:12,min:10,max:15},
   {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:2,reps:10,min:8,max:12},
-  {name:'Adducteurs machine',group:'Fessiers',sets:2,reps:12,min:12,max:15},
-  {name:'Abducteurs machine',group:'Fessiers',sets:2,reps:12,min:12,max:15},
-  {name:'Mollets assis machine',group:'Mollets',sets:2,reps:15,min:12,max:20},
-  {name:'Crunch machine',group:'Abdos',sets:2,reps:12,min:12,max:15}
+  {name:'Hip thrust',group:'Fessiers',sets:2,reps:10,min:8,max:12},
+  {name:'Adducteurs machine',group:'Fessiers',sets:2,reps:15,min:12,max:20},
+  {name:'Abducteurs machine',group:'Fessiers',sets:2,reps:15,min:12,max:20},
+  {name:'Mollets debout haltères',group:'Mollets',sets:2,reps:15,min:12,max:20},
+  {name:'Relevé de jambes chaise romaine',group:'Abdos',sets:2,reps:12,min:10,max:15},
+  {name:'Bird-dog',group:'Lombaires',sets:2,reps:10,min:8,max:12}
  ]}
 };
 function vUpperLowerProgram(){
