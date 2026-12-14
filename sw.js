@@ -2,7 +2,7 @@
 // Stratégie : réseau d'abord (pour recevoir les mises à jour), mais si le réseau
 // ne répond pas en 2,5 s (mauvaise couverture), on sert tout de suite la copie en cache.
 const CACHE = 'suivi-forme-v36';
-const SHELL = ['./', 'index.html', 'styles.css?v=35', 'app.js?v=35', 'guide.js?v=35', 'manifest.webmanifest?v=35', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const SHELL = ['./', 'index.html', 'styles.css?v=36', 'app.js?v=36', 'guide.js?v=36', 'manifest.webmanifest?v=36', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const TIMEOUT = 2500;
 
 self.addEventListener('install', e => {
