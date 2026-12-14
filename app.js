@@ -278,7 +278,7 @@ const UPPER_LOWER_ROUTINES={
   {name:'Hack squat',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
   {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
   {name:'Leg curl allongé',group:'Ischios',sets:3,reps:12,min:10,max:15},
-  {name:'Fentes marchées longues',group:'Fessiers',sets:2,reps:10,min:8,max:12},
+  {name:'Hip thrust',group:'Fessiers',sets:2,reps:12,min:10,max:15},
   {name:'Adducteurs machine',group:'Adducteurs',sets:2,reps:15,min:12,max:20},
   {name:'Abducteurs machine',group:'Abducteurs',sets:2,reps:15,min:12,max:20},
   {name:'Mollets debout haltères',group:'Mollets',sets:2,reps:15,min:12,max:20},
