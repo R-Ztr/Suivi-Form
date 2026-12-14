@@ -210,20 +210,26 @@ const PPL_ROUTINES={
  PUSH:{label:'Push',focus:'Pectoraux · épaules · triceps',exercises:[
   {name:'Chest press convergente',group:'Pectoraux',sets:2,reps:10,min:8,max:12},
   {name:'Développé incliné machine',group:'Pectoraux',sets:2,reps:10,min:8,max:12},
-  {name:'Élévations latérales machine',group:'Épaules',sets:2,reps:12,min:12,max:15},
+  {name:'Développé épaules machine',group:'Épaules',sets:2,reps:10,min:8,max:12},
+  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
   {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15}
  ]},
  PULL:{label:'Pull',focus:'Dos · biceps · arrière d’épaules',exercises:[
   {name:'Rowing convergent',group:'Dos',sets:2,reps:10,min:8,max:12},
   {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:2,reps:10,min:8,max:12},
+  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
   {name:'Curl biceps machine',group:'Biceps',sets:2,reps:12,min:10,max:15},
-  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:12,min:12,max:15}
+  {name:'Curl marteau',group:'Biceps',sets:2,reps:12,min:10,max:15},
+  {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15}
  ]},
  LEGS:{label:'Legs',focus:'Quadriceps · ischio-jambiers · mollets',exercises:[
   {name:'Presse à cuisses',group:'Quadriceps',sets:2,reps:10,min:10,max:12},
   {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
   {name:'Leg curl assis',group:'Ischios',sets:2,reps:12,min:10,max:15},
-  {name:'Mollets assis machine',group:'Mollets',sets:2,reps:15,min:12,max:20},
+  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:2,reps:10,min:8,max:12},
+  {name:'Adducteurs machine',group:'Adducteurs',sets:2,reps:15,min:12,max:20},
+  {name:'Abducteurs machine',group:'Abducteurs',sets:2,reps:15,min:12,max:20},
+  {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
   {name:'Crunch machine',group:'Abdos',sets:2,reps:12,min:12,max:15}
  ]}
 };
@@ -238,52 +244,42 @@ function vPPLProgram(){
 }
 
 const UPPER_LOWER_ROUTINES={
- 'UPPER A':{label:'Upper A · complet',focus:'Pectoraux · dos (largeur + épaisseur) · deltoïdes avant, moyen et arrière · biceps · triceps · trapèzes · avant-bras',exercises:[
-  {name:'Chest press convergente',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
-  {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:2,reps:10,min:8,max:12},
-  {name:'Rowing convergent',group:'Dos',sets:2,reps:10,min:8,max:12},
+ 'UPPER A':{label:'Upper A',focus:'Épaisseur · pecs, dos, épaules, bras',exercises:[
+  {name:'Chest press convergente',group:'Pectoraux',sets:3,reps:8,min:6,max:10},
+  {name:'Rowing convergent',group:'Dos',sets:3,reps:10,min:8,max:12},
+  {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:3,reps:10,min:8,max:12},
   {name:'Développé épaules machine',group:'Épaules',sets:2,reps:10,min:8,max:12},
-  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
-  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Élévations latérales',group:'Épaules',sets:3,reps:15,min:12,max:20},
   {name:'Curl barre EZ',group:'Biceps',sets:2,reps:10,min:8,max:12},
-  {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15},
-  {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
-  {name:'Curl inversé barre',group:'Avant-bras',sets:2,reps:12,min:10,max:15}
+  {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15}
  ]},
- 'LOWER A':{label:'Lower A · complet',focus:'Quadriceps · ischios · fessiers · adducteurs · abducteurs · mollets · abdominaux · lombaires',exercises:[
+ 'LOWER A':{label:'Lower A',focus:'Quadriceps · ischios · fessiers · adducteurs · mollets · abdos',exercises:[
   {name:'Presse à cuisses',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
-  {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
   {name:'Leg curl assis',group:'Ischios',sets:3,reps:12,min:10,max:15},
-  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:2,reps:10,min:8,max:12},
-  {name:'Hip thrust',group:'Fessiers',sets:2,reps:10,min:8,max:12},
-  {name:'Adducteurs machine',group:'Adducteurs',sets:2,reps:15,min:12,max:20},
-  {name:'Abducteurs machine',group:'Abducteurs',sets:2,reps:15,min:12,max:20},
-  {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
-  {name:'Crunch machine',group:'Abdos',sets:2,reps:15,min:12,max:20},
-  {name:'Hyperextensions',group:'Lombaires',sets:2,reps:12,min:10,max:15}
- ]},
- 'UPPER B':{label:'Upper B · complet',focus:'Pectoraux · dos (angles complémentaires) · deltoïdes avant, moyen et arrière · biceps · triceps · trapèzes · avant-bras',exercises:[
-  {name:'Développé incliné machine',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
-  {name:'Pec deck / Butterfly',group:'Pectoraux',sets:2,reps:12,min:10,max:15},
-  {name:'Tirage vertical divergent (2 poignées)',group:'Dos',sets:2,reps:10,min:8,max:12},
-  {name:'Rowing assis machine',group:'Dos',sets:2,reps:10,min:8,max:12},
-  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
-  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
-  {name:'Curl pupitre machine',group:'Biceps',sets:2,reps:12,min:10,max:15},
-  {name:'Extension nuque haltère',group:'Triceps',sets:2,reps:12,min:10,max:15},
-  {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
-  {name:'Curl poignets haltère',group:'Avant-bras',sets:2,reps:15,min:12,max:20}
- ]},
- 'LOWER B':{label:'Lower B · complet',focus:'Quadriceps · ischios · fessiers · adducteurs · abducteurs · mollets · abdominaux · lombaires',exercises:[
-  {name:'Hack squat',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
   {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
-  {name:'Leg curl allongé',group:'Ischios',sets:3,reps:12,min:10,max:15},
-  {name:'Hip thrust',group:'Fessiers',sets:2,reps:12,min:10,max:15},
+  {name:'Hip thrust machine',group:'Fessiers',sets:3,reps:10,min:8,max:12},
   {name:'Adducteurs machine',group:'Adducteurs',sets:2,reps:15,min:12,max:20},
-  {name:'Abducteurs machine',group:'Abducteurs',sets:2,reps:15,min:12,max:20},
-  {name:'Mollets debout haltères',group:'Mollets',sets:2,reps:15,min:12,max:20},
-  {name:'Relevé de jambes chaise romaine',group:'Abdos',sets:2,reps:12,min:10,max:15},
-  {name:'Bird-dog',group:'Lombaires',sets:2,reps:10,min:8,max:12}
+  {name:'Mollets à la presse',group:'Mollets',sets:3,reps:15,min:12,max:20},
+  {name:'Crunch machine',group:'Abdos',sets:2,reps:15,min:12,max:20}
+ ]},
+ 'UPPER B':{label:'Upper B',focus:'Largeur · haut des pecs, dos, arrière d’épaules, bras, trapèzes',exercises:[
+  {name:'Développé incliné machine',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
+  {name:'Tirage vertical divergent (2 poignées)',group:'Dos',sets:3,reps:10,min:8,max:12},
+  {name:'Rowing assis machine',group:'Dos',sets:2,reps:10,min:8,max:12},
+  {name:'Pec deck / Butterfly',group:'Pectoraux',sets:2,reps:12,min:10,max:15},
+  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Dips assistés machine',group:'Triceps',sets:2,reps:10,min:8,max:12},
+  {name:'Curl marteau',group:'Biceps',sets:2,reps:12,min:10,max:15},
+  {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15}
+ ]},
+ 'LOWER B':{label:'Lower B',focus:'Chaîne arrière · ischios, fessiers, lombaires · quadriceps · abducteurs · mollets · abdos',exercises:[
+  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:3,reps:10,min:8,max:12},
+  {name:'V-squat machine',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
+  {name:'Abducteurs machine',group:'Abducteurs',sets:3,reps:15,min:12,max:20},
+  {name:'Mollets à la presse',group:'Mollets',sets:3,reps:15,min:12,max:20},
+  {name:'Hyperextensions',group:'Lombaires',sets:3,reps:12,min:10,max:15},
+  {name:'Relevé de jambes chaise romaine',group:'Abdos',sets:2,reps:12,min:10,max:15}
  ]}
 };
 function vUpperLowerProgram(){
@@ -338,7 +334,8 @@ const FULL_BODY_ROUTINES={
   {name:'Chest press convergente',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
   {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:3,reps:10,min:8,max:12},
   {name:'Leg curl assis',group:'Ischios',sets:2,reps:12,min:10,max:15},
-  {name:'Élévations latérales machine',group:'Épaules',sets:2,reps:12,min:12,max:15},
+  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
   {name:'Crunch machine',group:'Abdos',sets:2,reps:12,min:12,max:15}
  ]},
  'FULL B':{label:'Full Body B',focus:'Corps entier · fessiers, dos, bras',exercises:[
@@ -373,12 +370,12 @@ function setProgram(p){if(!PROGRAMS[p])return;S.p.prog=p;save();render();toast('
 function startRoutine(prog,type,mode){const R=ALL_R()[type];if(!R)return;if(S.draft&&!confirm('Une séance est déjà en cours. La remplacer ?'))return;const obj=objOf(),taken=new Set(),subs=[];
  let RX=routineEx(type);if(mode===30)RX=RX.slice(0,3).map(e=>({...e,sets:Math.min(e.sets,2)}));if(mode===45)RX=RX.slice(0,5).map(e=>({...e,sets:Math.min(e.sets,3)}));if(mode==='light')RX=RX.map(e=>({...e,sets:Math.max(1,e.sets-1)}));const exercises=RX.map(ex=>{const nm=subFor(ex.name,ex.group,taken);taken.add(exKey(nm));if(exKey(nm)!==exKey(ex.name))subs.push(nm);const prev=lastSetsFor(nm)||[];return{id:uid(),name:nm,group:ex.group,min:ex.min,max:ex.max,sets:Array.from({length:ex.sets},(_,i)=>{const p=prev[i]||prev[prev.length-1]||{},old=n(p.reps);return{kg:p.kg||'',reps:ok(old)&&old>=ex.min&&old<=ex.max?String(old):String(ex.reps),rir:p.rir||'2'}})}});
  if(mode==='light')exercises.forEach(e=>e.sets.forEach(z=>{if(n(z.kg)>0)z.kg=String(roundKg(n(z.kg)*.9))}));S.draft={id:uid(),d:day,gym:curGym().name,type,program:prog,programLabel:PROGRAMS[prog].label+' · '+OBJS[obj][0]+(mode==='light'?' · allégée':mode?' · express '+mode+' min':''),ready:readyScore(),express:mode||null,obj,startedAt:new Date().toISOString(),exercises};workoutSearch='';workoutGroup='Tous';workoutEquip='M';save();render();if(subs.length)toast(subs.length+' exercice'+(subs.length>1?'s':'')+' adapté'+(subs.length>1?'s':'')+' à ta salle')}
-function progVolume(prog){const w=Math.min(7,Math.max(1,n(S.p.wg)||4)),R=PROGRAMS[prog].R,freq={};Object.keys(R).forEach(t=>freq[t]=1);if(prog==='PPL'&&w>=6)Object.keys(R).forEach(t=>freq[t]=2);if(prog==='FULL_BODY'){const f=Math.min(4,Math.max(2,w));freq['FULL A']=Math.ceil(f/2);freq['FULL B']=Math.floor(f/2)}const by={};Object.keys(R).forEach(t=>routineEx(t).forEach(e=>{by[e.group]=(by[e.group]||0)+e.sets*freq[t]}));return{by,freq}}
-function vProgramsDetail(){const prog=nextSession().prog,P=PROGRAMS[prog],obj=objOf(),{by,freq}=progVolume(prog);
+function progVolume(prog){const w=Math.min(7,Math.max(1,n(S.p.wg)||4)),R=PROGRAMS[prog].R,freq={};Object.keys(R).forEach(t=>freq[t]=1);if(prog==='PPL'&&w>=6)Object.keys(R).forEach(t=>freq[t]=2);if(prog==='FULL_BODY'){const f=Math.min(4,Math.max(2,w));freq['FULL A']=Math.ceil(f/2);freq['FULL B']=Math.floor(f/2)}const by={},ind={};Object.keys(R).forEach(t=>routineEx(t).forEach(e=>{by[e.group]=(by[e.group]||0)+e.sets*freq[t];secGroups(exGuide(e.name).sec).filter(g=>g!==e.group).forEach(g=>{ind[g]=(ind[g]||0)+e.sets*freq[t]*.5})}));return{by,ind,freq}}
+function vProgramsDetail(){const prog=nextSession().prog,P=PROGRAMS[prog],obj=objOf(),{by,ind,freq}=progVolume(prog);
  const cards=Object.entries(P.R).map(([t,rt])=>{const L=routineEx(t),taken=new Set();return `<article class="ppl-routine-card"><div class="ppl-routine-head"><div><span class="ppl-routine-kicker">${t}${freq[t]>1?' · ×'+freq[t]+' / sem':''}</span><h3>${rt.label}</h3></div><span class="tag">${L.reduce((a,x)=>a+x.sets,0)} séries</span></div><p>${esc(rt.focus)}</p><ul>${L.map((ex,i)=>{const s=subFor(ex.name,ex.group,taken);taken.add(exKey(s));const base=rt.exercises[i];return `<li><span>${esc(s)}${exKey(s)!==exKey(ex.name)?` <small class="mu">(au lieu de ${esc(ex.name)})</small>`:''}</span><b${ex.sets!==base.sets||ex.min!==base.min?' class="good"':''}>${ex.sets} × ${ex.min}–${ex.max}</b></li>`}).join('')}</ul><button type="button" class="p" onclick="startRoutine('${prog}','${t}')">Démarrer ${rt.label}</button></article>`}).join('');
- const groups=['Pectoraux','Dos','Épaules','Biceps','Triceps','Quadriceps','Ischios','Fessiers','Adducteurs','Abducteurs','Mollets','Abdos','Trapèzes','Avant-bras','Lombaires'].filter(g=>by[g]||!['Trapèzes','Avant-bras','Lombaires'].includes(g));
- const bars=groups.map(g=>{const c=by[g]||0,small=['Biceps','Triceps','Mollets','Abdos','Fessiers','Adducteurs','Abducteurs','Trapèzes','Avant-bras','Lombaires'].includes(g),lo=small?4:8;return `<div class="vol-row"><span>${g}</span><div class="bar"><i style="width:${Math.min(100,c/20*100)}%;background:${c>=lo?'var(--b)':c>0?'#ffb65c':'var(--line)'}"></i></div><b>${c}</b></div>`}).join('');
- return `<section class="card"><div class="split"><div><div class="hero-kicker">${P.label} · ${P.days}</div><h2 style="margin:4px 0">Adapté à : ${OBJS[obj][0]}</h2></div></div><p class="mu">${OBJS[obj][1]}</p><div class="vol-box"><b>Séries par muscle et par semaine</b><p class="mu">Avec ${n(S.p.wg)||4} séance(s) / sem. Repère : 8 à 20 séries pour les gros muscles, 4 et plus pour bras, fessiers, mollets et abdos (les gros exercices les travaillent déjà).</p>${bars}</div></section><div class="ppl-grid">${cards}</div>`}
+ const groups=['Pectoraux','Dos','Épaules','Biceps','Triceps','Quadriceps','Ischios','Fessiers','Adducteurs','Abducteurs','Mollets','Abdos','Trapèzes','Avant-bras','Lombaires'];
+ const bars=groups.map(g=>{const c=by[g]||0,ii=Math.round((ind[g]||0)*2)/2,eff=c+ii,small=['Biceps','Triceps','Mollets','Abdos','Fessiers','Adducteurs','Abducteurs','Trapèzes','Avant-bras','Lombaires'].includes(g),lo=small?4:8;return `<div class="vol-row"><span>${g}</span><div class="bar vol-bar"><i style="width:${Math.min(100,c/20*100)}%;background:${eff>=lo?'var(--b)':eff>0?'#ffb65c':'var(--line)'}"></i><i style="width:${Math.min(100-Math.min(100,c/20*100),ii/20*100)}%;background:${eff>=lo?'var(--b)':'#ffb65c'};opacity:.4"></i></div><b>${c}${ii?`<small>+${String(ii).replace('.',',')}</small>`:''}</b></div>`}).join('');
+ return `<section class="card"><div class="split"><div><div class="hero-kicker">${P.label} · ${P.days}</div><h2 style="margin:4px 0">Adapté à : ${OBJS[obj][0]}</h2></div></div><p class="mu">${OBJS[obj][1]}</p><div class="vol-box"><b>Séries par muscle et par semaine</b><p class="mu">Avec ${n(S.p.wg)||4} séance(s) / sem. Chiffre = séries directes ; <small>+x</small> = travail indirect compté à moitié (ex. les rowings font aussi travailler biceps, trapèzes et avant-bras). Repère : 8 à 20 pour les gros muscles, 4 et plus pour les petits.</p>${bars}</div></section><div class="ppl-grid">${cards}</div>`}
 // V25 — Ma salle : machines disponibles et remplacements automatiques
 const SUBS={
  'Chest press convergente':['Chest press','Développé couché Smith machine','Développé couché haltères','Développé couché'],
@@ -397,6 +394,7 @@ const SUBS={
  'Dips assistés machine':['Dips machine assise','Extension triceps machine','Extension corde'],
  'Presse à cuisses':['Presse horizontale','Hack squat','Squat Smith machine','Goblet squat'],
  'Hack squat':['Pendulum squat','V-squat machine','Squat Smith machine','Presse à cuisses'],
+ 'V-squat machine':['Hack squat','Pendulum squat','Squat Smith machine','Presse à cuisses'],
  'Leg extension':['Sissy squat assisté'],
  'Leg curl assis':['Leg curl allongé','Leg curl debout'],
  'Leg curl allongé':['Leg curl assis','Leg curl debout'],
@@ -513,8 +511,8 @@ function addIdea(i){const c=IDEAS[i];if(!c)return;const sl=$('#qss'),slot=sl?sl.
 function muscleHeat(){const today=localDate(),from=dstr(6),G=Object.keys(MUSCLE_RECOVERY),st={};G.forEach(g=>{const L=S.sets.filter(x=>grpOf(x.ex)===g),last=L.map(x=>x.d).sort().pop(),h=last?Math.floor((new Date(today+'T12:00:00')-new Date(last+'T12:00:00'))/36e5):null,sets=L.filter(x=>x.d>=from).reduce((a,x)=>a+(x.sets||1),0);st[g]={last,h,sets,cls:h===null||h>=8*24?'off':h<MUSCLE_RECOVERY[g].min?'rec':'ok'}});
  const col=g=>{const s=st[g];return s.cls==='off'?'#2a3540':s.cls==='rec'?'#ffb65c':`rgba(197,255,74,${Math.min(1,.35+s.sets/16)})`};
  const z=(g,d)=>`<path d="${d}" fill="${col(g)}" stroke="${g===heatSel?'#fff':'#0a0e13'}" stroke-width="${g===heatSel?2:1}" class="heat-zone" role="button" tabindex="0" onclick="heatSel=heatSel==='${g}'?null:'${g}';KEEP=1;render()"><title>${g} : ${st[g].sets} séries / 7 j</title></path>`,base='<path d="M108 45 L106 57 Q90 56 79 68 L61 119 Q57 130 65 133 Q72 135 76 125 L92 91 L89 126 L98 161 L91 218 L83 286 Q82 297 92 298 Q101 299 104 286 L118 218 L122 218 L136 286 Q139 299 148 298 Q158 297 157 286 L149 218 L142 161 L151 126 L148 91 L164 125 Q168 135 175 133 Q183 130 179 119 L161 68 Q150 56 134 57 L132 45 Z" fill="#17212b"/><circle cx="120" cy="28" r="17" fill="#17212b"/>',sh='M91 65 Q99 58 108 64 L106 82 Q98 91 88 81 Z',sh2='M132 64 Q141 58 149 65 L152 81 Q142 91 134 82 Z',ar='M83 89 L95 96 L88 119 L78 117 Z',ar2='M145 96 L157 89 L162 117 L152 119 Z',fa='M76 119 L87 121 L77 131 L64 127 Z',fa2='M164 119 L153 121 L163 131 L176 127 Z',ca='M95 244 L111 244 L104 286 L91 286 Z',ca2='M129 244 L145 244 L149 286 L136 286 Z';
- const front=`<svg viewBox="55 5 130 300" class="heat-svg" aria-label="Vue de face">${base}${z('Épaules',sh)}${z('Épaules',sh2)}${z('Pectoraux','M103 78 Q112 72 119 80 L119 106 Q108 109 96 96 Z')}${z('Pectoraux','M121 80 Q128 72 137 78 L144 96 Q132 109 121 106 Z')}${z('Biceps',ar)}${z('Biceps',ar2)}${z('Abdos','M108 109 L132 109 L136 155 L104 155 Z')}${z('Quadriceps','M99 163 L118 163 L112 220 L99 244 L94 218 Z')}${z('Quadriceps','M122 163 L141 163 L146 218 L141 244 L128 220 Z')}${z('Avant-bras',fa)}${z('Avant-bras',fa2)}${z('Mollets',ca)}${z('Mollets',ca2)}</svg>`;
- const back=`<svg viewBox="55 5 130 300" class="heat-svg" aria-label="Vue de dos">${base}${z('Épaules',sh)}${z('Épaules',sh2)}${z('Dos','M105 75 L119 70 L119 133 L101 124 L96 91 Z')}${z('Dos','M121 70 L135 75 L144 91 L139 124 L121 133 Z')}${z('Trapèzes','M107 60 L120 55 L133 60 L129 73 L120 77 L111 73 Z')}${z('Lombaires','M101 125 L119 134 L121 134 L139 125 L140 138 Q120 133 100 138 Z')}${z('Triceps',ar)}${z('Triceps',ar2)}${z('Avant-bras',fa)}${z('Avant-bras',fa2)}${z('Fessiers','M99 142 Q109 134 119 143 L118 166 L99 165 Z')}${z('Fessiers','M121 143 Q131 134 141 142 L141 165 L122 166 Z')}${z('Ischios','M99 166 L118 166 L112 220 L99 244 L94 218 Z')}${z('Ischios','M122 166 L141 166 L146 218 L141 244 L128 220 Z')}${z('Mollets',ca)}${z('Mollets',ca2)}</svg>`;
+ const front=`<svg viewBox="55 5 130 300" class="heat-svg" aria-label="Vue de face">${base}${z('Épaules',sh)}${z('Épaules',sh2)}${z('Pectoraux','M103 78 Q112 72 119 80 L119 106 Q108 109 96 96 Z')}${z('Pectoraux','M121 80 Q128 72 137 78 L144 96 Q132 109 121 106 Z')}${z('Biceps',ar)}${z('Biceps',ar2)}${z('Abdos','M108 109 L132 109 L136 155 L104 155 Z')}${z('Quadriceps','M99 163 L118 163 L112 220 L99 244 L94 218 Z')}${z('Quadriceps','M122 163 L141 163 L146 218 L141 244 L128 220 Z')}${z('Adducteurs','M112 168 L118 166 L117 200 L112 206 Z')}${z('Adducteurs','M128 168 L122 166 L123 200 L128 206 Z')}${z('Avant-bras',fa)}${z('Avant-bras',fa2)}${z('Mollets',ca)}${z('Mollets',ca2)}</svg>`;
+ const back=`<svg viewBox="55 5 130 300" class="heat-svg" aria-label="Vue de dos">${base}${z('Épaules',sh)}${z('Épaules',sh2)}${z('Dos','M105 75 L119 70 L119 133 L101 124 L96 91 Z')}${z('Dos','M121 70 L135 75 L144 91 L139 124 L121 133 Z')}${z('Trapèzes','M107 60 L120 55 L133 60 L129 73 L120 77 L111 73 Z')}${z('Lombaires','M101 125 L119 134 L121 134 L139 125 L140 138 Q120 133 100 138 Z')}${z('Triceps',ar)}${z('Triceps',ar2)}${z('Avant-bras',fa)}${z('Avant-bras',fa2)}${z('Abducteurs','M95 140 L100 138 L100 160 L95 158 Z')}${z('Abducteurs','M145 140 L140 138 L140 160 L145 158 Z')}${z('Fessiers','M99 142 Q109 134 119 143 L118 166 L99 165 Z')}${z('Fessiers','M121 143 Q131 134 141 142 L141 165 L122 166 Z')}${z('Ischios','M99 166 L118 166 L112 220 L99 244 L94 218 Z')}${z('Ischios','M122 166 L141 166 L146 218 L141 244 L128 220 Z')}${z('Mollets',ca)}${z('Mollets',ca2)}</svg>`;
  const inP=progVolume(nextSession().prog).by,off=G.filter(g=>st[g].cls==='off'&&(inP[g]||st[g].last)),rec=G.filter(g=>st[g].cls==='rec');
  return `<div class="heat"><div class="heat-figs"><figure>${front}<figcaption>Face</figcaption></figure><figure>${back}<figcaption>Dos</figcaption></figure></div><div class="heat-leg"><span><i style="background:var(--b)"></i>Travaillé (plus c’est vif, plus de séries)</span><span><i style="background:#ffb65c"></i>En récup</span><span><i style="background:#2a3540"></i>Pas touché depuis 8 j+</span></div>${off.length?`<p class="heat-note">⚠️ Oublié${off.length>1?'s':''} : <b>${off.join(', ')}</b></p>`:'<p class="heat-note good">Tous les muscles ont été travaillés cette semaine 👌</p>'}${rec.length?`<p class="mu">En récupération : ${rec.join(', ')}.</p>`:''}${heatDetail(heatSel)}<div class="heat-list">${G.map(g=>`<button type="button" class="heat-chip${g===heatSel?' on':''} ${st[g].cls}" onclick="heatSel=heatSel==='${g}'?null:'${g}';KEEP=1;render()">${g} <b>${st[g].sets}</b></button>`).join('')}</div><p class="mu">Séries sur 7 jours par muscle principal travaillé.</p></div>`}
 // V28 — objectifs avec une date
@@ -787,6 +785,8 @@ const MUSCLE_RECOVERY={
  Abdos:{min:24,max:48,tip:'Le gainage du tronc intervient aussi sur beaucoup de mouvements composés.'},
  Trapèzes:{min:48,max:48,tip:'Les rowings, tirages et soulevés de terre les font déjà beaucoup travailler.'},
  'Avant-bras':{min:24,max:48,tip:'Ils travaillent à chaque tirage et à chaque curl : la prise fatigue vite.'},
+ Adducteurs:{min:48,max:72,tip:'La presse, les squats et les fentes les font aussi travailler.'},
+ Abducteurs:{min:48,max:72,tip:'Les fessiers (hip thrust, fentes) les sollicitent déjà en partie.'},
  Lombaires:{min:48,max:72,tip:'Squats, soulevés de terre et rowings buste penché les sollicitent déjà fortement.'}
 };
 function selectMuscle(name){if(!MUSCLE_RECOVERY[name])return;selectedMuscle=name;render()}
@@ -930,7 +930,7 @@ let tx0=0,ty0=0;document.addEventListener('touchstart',e=>{const t=e.changedTouc
 document.addEventListener('touchend',e=>{if(tab!=='jour'||(e.target.closest&&e.target.closest('input,select,textarea,svg,details,button')))return;const t=e.changedTouches[0],dx=t.clientX-tx0,dy=t.clientY-ty0;if(Math.abs(dx)>90&&Math.abs(dy)<45)shiftDay(dx<0?1:-1)},{passive:true});
 const TABS=[['jour',"Accueil"],['force','Musculation'],['progression','Progression'],['plus','Plus']];
 let uxOpenSections={};
-function render(){document.querySelectorAll('main details[data-ux-key][open]').forEach(d=>uxOpenSections[d.dataset.uxKey]=true);const same=tab===lastTab,y=same?window.scrollY:0,snap=KEEP&&same?[...document.querySelectorAll('main [name]')].filter(e=>e.value&&e.form&&e.type!=='date').map(e=>[e.form.id||'',e.name,e.value]):[];KEEP=0;lastTab=tab;$('#app').innerHTML=`<header><h1>Suivi Forme <span class="tag">V33</span></h1><nav>${TABS.map(([k,l])=>`<button class="${k===tab||(k==='plus'&&['recettes','cal','pro','cardio','salle','raccourci'].includes(tab))?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('')}</nav></header><main>${({lib:vLib,raccourci:vRaccourci,salle:vSalle,jour:vJour,mes:vMes,force:vForce,progression:vProgression,recettes:vRecettes,cardio:vCardio,evo:vEvo,cal:vCalendrier,ph:vPh,pro:vPro,plus:vPlus}[tab]||vJour)()}</main>${bnav()}${tab==='jour'?'<button class="fab" aria-label="Ajouter un aliment" onclick="fabGo()">+</button>':''}`;document.querySelectorAll('main details[data-ux-key]').forEach(d=>{if(uxOpenSections[d.dataset.uxKey])d.open=true});snap.forEach(([fi,nm,v])=>{const e=[...document.querySelectorAll('main [name="'+nm+'"]')].find(x=>x.form&&(x.form.id||'')===fi);if(e&&!e.value&&e.tagName!=='SELECT')e.value=v});window.scrollTo(0,y);if(QS&&$('#qsr'))qsDraw();if(tab==='ph'||(tab==='progression'&&progressView==='ph'))loadPhotos();wakeSync()}
+function render(){document.querySelectorAll('main details[data-ux-key][open]').forEach(d=>uxOpenSections[d.dataset.uxKey]=true);const same=tab===lastTab,y=same?window.scrollY:0,snap=KEEP&&same?[...document.querySelectorAll('main [name]')].filter(e=>e.value&&e.form&&e.type!=='date').map(e=>[e.form.id||'',e.name,e.value]):[];KEEP=0;lastTab=tab;$('#app').innerHTML=`<header><h1>Suivi Forme <span class="tag">V34</span></h1><nav>${TABS.map(([k,l])=>`<button class="${k===tab||(k==='plus'&&['recettes','cal','pro','cardio','salle','raccourci'].includes(tab))?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('')}</nav></header><main>${({lib:vLib,raccourci:vRaccourci,salle:vSalle,jour:vJour,mes:vMes,force:vForce,progression:vProgression,recettes:vRecettes,cardio:vCardio,evo:vEvo,cal:vCalendrier,ph:vPh,pro:vPro,plus:vPlus}[tab]||vJour)()}</main>${bnav()}${tab==='jour'?'<button class="fab" aria-label="Ajouter un aliment" onclick="fabGo()">+</button>':''}`;document.querySelectorAll('main details[data-ux-key]').forEach(d=>{if(uxOpenSections[d.dataset.uxKey])d.open=true});snap.forEach(([fi,nm,v])=>{const e=[...document.querySelectorAll('main [name="'+nm+'"]')].find(x=>x.form&&(x.form.id||'')===fi);if(e&&!e.value&&e.tagName!=='SELECT')e.value=v});window.scrollTo(0,y);if(QS&&$('#qsr'))qsDraw();if(tab==='ph'||(tab==='progression'&&progressView==='ph'))loadPhotos();wakeSync()}
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 try{if("serviceWorker"in navigator&&location.protocol.indexOf("http")===0)navigator.serviceWorker.register("sw.js")}catch(e){}
 render();urlImport();

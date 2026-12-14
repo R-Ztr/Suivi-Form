@@ -763,3 +763,4 @@ body:has(#rest .t) #toast{bottom:calc(160px + env(safe-area-inset-bottom))}
 .cb-out{margin-top:10px;font-size:13.5px;color:var(--mute)}.cb-out b{color:#ff8fa6;font-size:16px}
 .cardio-add{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cardio-add .meal-slot-chip{padding:9px 12px;border-radius:99px;font-size:13px}
 .cardio-sug{width:100%;margin:10px 0 0}
+.vol-bar{display:flex}.vol-bar i{display:block;height:100%;flex:0 0 auto}.vol-row b small{font-size:10px;color:var(--mute);font-weight:600;margin-left:1px}
