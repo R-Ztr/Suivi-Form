@@ -244,53 +244,65 @@ function vPPLProgram(){
 }
 
 const UPPER_LOWER_ROUTINES={
- 'UPPER A':{label:'Upper A',focus:'Pecs · dos épais · épaules larges · bras',exercises:[
-  {name:'Chest press convergente',group:'Pectoraux',sets:4,reps:8,min:6,max:10},
-  {name:'Rowing convergent',group:'Dos',sets:4,reps:10,min:8,max:12},
-  {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:3,reps:10,min:8,max:12},
-  {name:'Élévations latérales',group:'Épaules',sets:4,reps:15,min:12,max:20},
+ 'UPPER A':{label:'Upper A · complet',focus:'Pectoraux · dos (largeur + épaisseur) · deltoïdes avant, moyen et arrière · biceps · triceps · trapèzes · avant-bras',exercises:[
+  {name:'Chest press convergente',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
+  {name:'Rowing convergent',group:'Dos',sets:3,reps:10,min:8,max:12},
+  {name:'Tirage vertical à barre (Lat Pulldown)',group:'Dos',sets:2,reps:10,min:8,max:12},
   {name:'Pec deck / Butterfly',group:'Pectoraux',sets:2,reps:12,min:10,max:15},
-  {name:'Curl barre EZ',group:'Biceps',sets:2,reps:10,min:8,max:12},
-  {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15}
- ]},
- 'LOWER A':{label:'Lower A',focus:'Quadriceps · ischios · fessiers + épaules (largeur)',exercises:[
-  {name:'Presse à cuisses',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
-  {name:'Leg curl assis',group:'Ischios',sets:3,reps:12,min:10,max:15},
-  {name:'Hip thrust machine',group:'Fessiers',sets:3,reps:10,min:8,max:12},
-  {name:'Élévations latérales',group:'Épaules',sets:3,reps:15,min:12,max:20},
-  {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
-  {name:'Adducteurs machine',group:'Adducteurs',sets:2,reps:15,min:12,max:20},
-  {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
-  {name:'Crunch machine',group:'Abdos',sets:2,reps:15,min:12,max:20}
- ]},
- 'UPPER B':{label:'Upper B',focus:'Haut des pecs · dos large · arrière d’épaules · trapèzes',exercises:[
-  {name:'Développé incliné machine',group:'Pectoraux',sets:4,reps:10,min:8,max:12},
-  {name:'Tirage vertical divergent (2 poignées)',group:'Dos',sets:3,reps:10,min:8,max:12},
-  {name:'Rowing assis machine',group:'Dos',sets:3,reps:10,min:8,max:12},
-  {name:'Élévations latérales',group:'Épaules',sets:4,reps:15,min:12,max:20},
-  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:3,reps:15,min:12,max:20},
-  {name:'Dips assistés machine',group:'Triceps',sets:2,reps:10,min:8,max:12},
-  {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15}
- ]},
- 'LOWER B':{label:'Lower B',focus:'Chaîne arrière · quadriceps + arrière d’épaules',exercises:[
-  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:3,reps:10,min:8,max:12},
-  {name:'V-squat machine',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
-  {name:'Élévations latérales',group:'Épaules',sets:3,reps:15,min:12,max:20},
+  {name:'Développé épaules machine',group:'Épaules',sets:2,reps:10,min:8,max:12},
+  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
   {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
-  {name:'Abducteurs machine',group:'Abducteurs',sets:3,reps:15,min:12,max:20},
+  {name:'Curl barre EZ',group:'Biceps',sets:2,reps:10,min:8,max:12},
+  {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15},
+  {name:'Shrug machine',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
+  {name:'Curl inversé barre',group:'Avant-bras',sets:2,reps:12,min:10,max:15}
+ ]},
+ 'LOWER A':{label:'Lower A · complet',focus:'Quadriceps · ischios · fessiers · adducteurs · abducteurs · mollets · abdominaux · lombaires',exercises:[
+  {name:'Presse à cuisses',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
+  {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
+  {name:'Leg curl assis',group:'Ischios',sets:3,reps:12,min:10,max:15},
+  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:2,reps:10,min:8,max:12},
+  {name:'Hip thrust machine',group:'Fessiers',sets:2,reps:10,min:8,max:12},
+  {name:'Adducteurs machine',group:'Adducteurs',sets:2,reps:15,min:12,max:20},
+  {name:'Abducteurs machine',group:'Abducteurs',sets:2,reps:15,min:12,max:20},
   {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
-  {name:'Hyperextensions',group:'Lombaires',sets:3,reps:12,min:10,max:15},
-  {name:'Relevé de jambes chaise romaine',group:'Abdos',sets:2,reps:12,min:10,max:15}
+  {name:'Crunch machine',group:'Abdos',sets:2,reps:15,min:12,max:20},
+  {name:'Hyperextensions',group:'Lombaires',sets:2,reps:12,min:10,max:15}
+ ]},
+ 'UPPER B':{label:'Upper B · complet',focus:'Pectoraux (accent haut) · dos (angles complémentaires) · deltoïdes avant, moyen et arrière · biceps · triceps · trapèzes · avant-bras',exercises:[
+  {name:'Développé incliné machine',group:'Pectoraux',sets:3,reps:10,min:8,max:12},
+  {name:'Rowing assis machine',group:'Dos',sets:3,reps:10,min:8,max:12},
+  {name:'Tirage vertical divergent (2 poignées)',group:'Dos',sets:2,reps:10,min:8,max:12},
+  {name:'Pec deck / Butterfly',group:'Pectoraux',sets:2,reps:12,min:10,max:15},
+  {name:'Développé épaules machine',group:'Épaules',sets:2,reps:10,min:8,max:12},
+  {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
+  {name:'Curl pupitre machine',group:'Biceps',sets:2,reps:12,min:10,max:15},
+  {name:'Dips assistés machine',group:'Triceps',sets:2,reps:10,min:8,max:12},
+  {name:'Shrug machine',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
+  {name:'Curl poignets haltère',group:'Avant-bras',sets:2,reps:15,min:12,max:20}
+ ]},
+ 'LOWER B':{label:'Lower B · complet',focus:'Quadriceps · ischios · fessiers · adducteurs · abducteurs · mollets · abdominaux · lombaires',exercises:[
+  {name:'Hack squat',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
+  {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
+  {name:'Leg curl allongé',group:'Ischios',sets:3,reps:12,min:10,max:15},
+  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:2,reps:10,min:8,max:12},
+  {name:'Hip thrust machine',group:'Fessiers',sets:2,reps:12,min:10,max:15},
+  {name:'Adducteurs machine',group:'Adducteurs',sets:2,reps:15,min:12,max:20},
+  {name:'Abducteurs machine',group:'Abducteurs',sets:2,reps:15,min:12,max:20},
+  {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
+  {name:'Relevé de jambes chaise romaine',group:'Abdos',sets:2,reps:12,min:10,max:15},
+  {name:'Bird-dog',group:'Lombaires',sets:2,reps:10,min:8,max:12}
  ]}
 };
 function vUpperLowerProgram(){
  if(S.draft)return '';
  const cards=Object.entries(UPPER_LOWER_ROUTINES).map(([type,routine])=>{
-  const count=routine.exercises.reduce((n,x)=>n+x.sets,0);
-  const rows=routine.exercises.map(ex=>'<li><span>'+esc(ex.name)+'</span><b>'+ex.sets+' × '+ex.min+'–'+ex.max+'</b></li>').join('');
+  const exercises=routineEx(type),count=exercises.reduce((n,x)=>n+x.sets,0);
+  const rows=exercises.map(ex=>'<li><span>'+esc(ex.name)+'</span><b>'+ex.sets+' × '+ex.min+'–'+ex.max+'</b></li>').join('');
   return '<article class="ppl-routine-card"><div class="ppl-routine-head"><div><span class="ppl-routine-kicker">'+type+'</span><h3>'+routine.label+'</h3></div><span class="tag">'+count+' séries</span></div><p>'+routine.focus+'</p><ul>'+rows+'</ul><button type="button" class="p" onclick="startUpperLowerWorkout(\''+type+'\')">Démarrer '+routine.label+'</button></article>';
  }).join('');
- return '<section class="card ppl-program"><div class="split"><div><div class="hero-kicker">PROGRAMME PERSONNALISÉ</div><h2>Upper / Lower · 4 jours</h2></div><span class="tag good">Machines prioritaires</span></div><p class="ppl-intro">Quatre séances préchargées pour entraîner chaque groupe musculaire deux fois par semaine. Les charges précédentes sont reprises automatiquement lorsqu’un exercice a déjà été réalisé.</p><div class="ppl-program-meta"><span>4 séances / semaine</span><span>2–3 séries / exercice</span><span>2–3 RIR</span><span>Objectif : ≈ 60 min</span></div><div class="ppl-routine-grid">'+cards+'</div><p class="mu ppl-note">Organisation conseillée : Upper A, Lower A, repos, Upper B, repos, Lower B, repos. Les exercices, séries et répétitions sont des points de départ : ajuste les charges et le temps de repos à ton niveau et au matériel disponible. Le soulevé de terre roumain est le seul mouvement avec haltères prévu dans ce programme.</p></section>';
+ return '<section class="card ppl-program"><div class="split"><div><div class="hero-kicker">PROGRAMME PERSONNALISÉ</div><h2>Upper / Lower · 4 jours</h2></div><span class="tag good">Machines prioritaires</span></div><p class="ppl-intro">Quatre séances préchargées pour entraîner chaque groupe musculaire deux fois par semaine. Les charges précédentes sont reprises automatiquement lorsqu’un exercice a déjà été réalisé.</p><div class="ppl-program-meta"><span>4 séances / semaine</span><span>2–3 séries / exercice</span><span>2–3 RIR</span><span>Objectif : ≈ 60 min</span></div><div class="ppl-routine-grid">'+cards+'</div><p class="mu ppl-note">Organisation conseillée : Upper A, Lower A, repos, Upper B, repos, Lower B, repos. Les exercices, séries et répétitions sont des points de départ : ajuste les charges et le temps de repos à ton niveau et au matériel disponible. Les machines sont prioritaires ; quelques mouvements libres complètent le travail des avant-bras et de la chaîne postérieure.</p></section>';
 }
 
 const ROTATIONS={UPPER_LOWER:['UPPER A','LOWER A','UPPER B','LOWER B'],PPL:['PUSH','PULL','LEGS']};
@@ -933,7 +945,7 @@ let tx0=0,ty0=0;document.addEventListener('touchstart',e=>{const t=e.changedTouc
 document.addEventListener('touchend',e=>{if(tab!=='jour'||(e.target.closest&&e.target.closest('input,select,textarea,svg,details,button')))return;const t=e.changedTouches[0],dx=t.clientX-tx0,dy=t.clientY-ty0;if(Math.abs(dx)>90&&Math.abs(dy)<45)shiftDay(dx<0?1:-1)},{passive:true});
 const TABS=[['jour',"Accueil"],['force','Musculation'],['progression','Progression'],['plus','Plus']];
 let uxOpenSections={};
-function render(){document.querySelectorAll('main details[data-ux-key][open]').forEach(d=>uxOpenSections[d.dataset.uxKey]=true);const same=tab===lastTab,y=same?window.scrollY:0,snap=KEEP&&same?[...document.querySelectorAll('main [name]')].filter(e=>e.value&&e.form&&e.type!=='date').map(e=>[e.form.id||'',e.name,e.value]):[];KEEP=0;lastTab=tab;$('#app').innerHTML=`<header><h1>Suivi Forme <span class="tag">V35</span></h1><nav>${TABS.map(([k,l])=>`<button class="${k===tab||(k==='plus'&&['recettes','cal','pro','cardio','salle','raccourci'].includes(tab))?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('')}</nav></header><main>${({lib:vLib,raccourci:vRaccourci,salle:vSalle,jour:vJour,mes:vMes,force:vForce,progression:vProgression,recettes:vRecettes,cardio:vCardio,evo:vEvo,cal:vCalendrier,ph:vPh,pro:vPro,plus:vPlus}[tab]||vJour)()}</main>${bnav()}${tab==='jour'?'<button class="fab" aria-label="Ajouter un aliment" onclick="fabGo()">+</button>':''}`;document.querySelectorAll('main details[data-ux-key]').forEach(d=>{if(uxOpenSections[d.dataset.uxKey])d.open=true});snap.forEach(([fi,nm,v])=>{const e=[...document.querySelectorAll('main [name="'+nm+'"]')].find(x=>x.form&&(x.form.id||'')===fi);if(e&&!e.value&&e.tagName!=='SELECT')e.value=v});window.scrollTo(0,y);if(QS&&$('#qsr'))qsDraw();if(tab==='ph'||(tab==='progression'&&progressView==='ph'))loadPhotos();wakeSync()}
+function render(){document.querySelectorAll('main details[data-ux-key][open]').forEach(d=>uxOpenSections[d.dataset.uxKey]=true);const same=tab===lastTab,y=same?window.scrollY:0,snap=KEEP&&same?[...document.querySelectorAll('main [name]')].filter(e=>e.value&&e.form&&e.type!=='date').map(e=>[e.form.id||'',e.name,e.value]):[];KEEP=0;lastTab=tab;$('#app').innerHTML=`<header><h1>Suivi Forme <span class="tag">V36</span></h1><nav>${TABS.map(([k,l])=>`<button class="${k===tab||(k==='plus'&&['recettes','cal','pro','cardio','salle','raccourci'].includes(tab))?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('')}</nav></header><main>${({lib:vLib,raccourci:vRaccourci,salle:vSalle,jour:vJour,mes:vMes,force:vForce,progression:vProgression,recettes:vRecettes,cardio:vCardio,evo:vEvo,cal:vCalendrier,ph:vPh,pro:vPro,plus:vPlus}[tab]||vJour)()}</main>${bnav()}${tab==='jour'?'<button class="fab" aria-label="Ajouter un aliment" onclick="fabGo()">+</button>':''}`;document.querySelectorAll('main details[data-ux-key]').forEach(d=>{if(uxOpenSections[d.dataset.uxKey])d.open=true});snap.forEach(([fi,nm,v])=>{const e=[...document.querySelectorAll('main [name="'+nm+'"]')].find(x=>x.form&&(x.form.id||'')===fi);if(e&&!e.value&&e.tagName!=='SELECT')e.value=v});window.scrollTo(0,y);if(QS&&$('#qsr'))qsDraw();if(tab==='ph'||(tab==='progression'&&progressView==='ph'))loadPhotos();wakeSync()}
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 try{if("serviceWorker"in navigator&&location.protocol.indexOf("http")===0)navigator.serviceWorker.register("sw.js")}catch(e){}
 render();urlImport();
