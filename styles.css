@@ -754,3 +754,12 @@ body:has(#rest .t) #toast{bottom:calc(160px + env(safe-area-inset-bottom))}
 .guide h3{margin:18px 0 6px;font-size:15px}.guide-errs{margin:0;padding-left:20px;display:grid;gap:6px;font-size:14px;color:#ffc4a8}
 .guide-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.guide-actions .p{flex:1;margin:0;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .next-more{margin-top:4px}.next-more>summary{font-size:13px;color:var(--mute);padding:8px 0;cursor:pointer;text-align:center}.next-more .next-alt{margin-top:4px}
+
+/* V32 — cardio */
+.cardio-sec h2{margin:0}.cardio-card{border-color:#ff6b8a40;background:linear-gradient(145deg,#1d1820,#111821)}.cardio-card .tag{color:#ff8fa6}
+.cb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}.cb-f{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mute)}.cb-f small{font-size:10.5px}.cb-f input{margin:0;text-align:center;font-weight:750;font-size:17px}
+.cb-int{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.cb-int .meal-slot-chip{padding:9px 4px;border-radius:10px}
+.cb-more{grid-column:1/-1;margin-top:2px}.cb-more>summary{font-size:12px;color:var(--mute);cursor:pointer;padding:6px 0}
+.cb-out{margin-top:10px;font-size:13.5px;color:var(--mute)}.cb-out b{color:#ff8fa6;font-size:16px}
+.cardio-add{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cardio-add .meal-slot-chip{padding:9px 12px;border-radius:99px;font-size:13px}
+.cardio-sug{width:100%;margin:10px 0 0}
