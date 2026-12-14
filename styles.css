@@ -753,3 +753,4 @@ body:has(#rest .t) #toast{bottom:calc(160px + env(safe-area-inset-bottom))}
 .guide-svg{max-width:120px}.guide-map p{font-size:12.5px;margin:6px 0 0;text-align:center}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
 .guide h3{margin:18px 0 6px;font-size:15px}.guide-errs{margin:0;padding-left:20px;display:grid;gap:6px;font-size:14px;color:#ffc4a8}
 .guide-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.guide-actions .p{flex:1;margin:0;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.next-more{margin-top:4px}.next-more>summary{font-size:13px;color:var(--mute);padding:8px 0;cursor:pointer;text-align:center}.next-more .next-alt{margin-top:4px}
