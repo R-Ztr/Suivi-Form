@@ -248,14 +248,13 @@ const UPPER_LOWER_ROUTINES={
   {name:'Curl barre EZ',group:'Biceps',sets:2,reps:10,min:8,max:12},
   {name:'Extension triceps machine',group:'Triceps',sets:2,reps:12,min:10,max:15},
   {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
-  {name:'Farmer walk',group:'Avant-bras',sets:2,reps:30,min:20,max:40}
+  {name:'Curl inversé barre',group:'Avant-bras',sets:2,reps:12,min:10,max:15}
  ]},
  'LOWER A':{label:'Lower A · complet',focus:'Quadriceps · ischios · fessiers · adducteurs · abducteurs · mollets · abdominaux · lombaires',exercises:[
   {name:'Presse à cuisses',group:'Quadriceps',sets:3,reps:10,min:8,max:12},
   {name:'Leg extension',group:'Quadriceps',sets:2,reps:12,min:10,max:15},
   {name:'Leg curl assis',group:'Ischios',sets:3,reps:12,min:10,max:15},
-  {name:'Soulevé de terre roumain haltères',group:'Ischios',sets:2,reps:10,min:8,max:12},
-  {name:'Hip thrust',group:'Fessiers',sets:2,reps:10,min:8,max:12},
+  {name:'Fentes marchées longues',group:'Fessiers',sets:2,reps:10,min:8,max:12},
   {name:'Adducteurs machine',group:'Fessiers',sets:2,reps:15,min:12,max:20},
   {name:'Abducteurs machine',group:'Fessiers',sets:2,reps:15,min:12,max:20},
   {name:'Mollets à la presse',group:'Mollets',sets:2,reps:15,min:12,max:20},
@@ -267,10 +266,11 @@ const UPPER_LOWER_ROUTINES={
   {name:'Pec deck / Butterfly',group:'Pectoraux',sets:2,reps:12,min:10,max:15},
   {name:'Tirage vertical divergent (2 poignées)',group:'Dos',sets:2,reps:10,min:8,max:12},
   {name:'Rowing assis machine',group:'Dos',sets:2,reps:10,min:8,max:12},
+  {name:'Développé épaules machine',group:'Épaules',sets:2,reps:10,min:8,max:12},
   {name:'Élévations latérales',group:'Épaules',sets:2,reps:15,min:12,max:20},
   {name:'Oiseau machine / Reverse pec deck',group:'Épaules',sets:2,reps:15,min:12,max:20},
   {name:'Curl pupitre machine',group:'Biceps',sets:2,reps:12,min:10,max:15},
-  {name:'Extension corde',group:'Triceps',sets:2,reps:12,min:10,max:15},
+  {name:'Extension nuque haltère',group:'Triceps',sets:2,reps:12,min:10,max:15},
   {name:'Shrugs haltères',group:'Trapèzes',sets:2,reps:12,min:10,max:15},
   {name:'Curl poignets haltère',group:'Avant-bras',sets:2,reps:15,min:12,max:20}
  ]},
