@@ -764,3 +764,12 @@ body:has(#rest .t) #toast{bottom:calc(160px + env(safe-area-inset-bottom))}
 .cardio-add{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cardio-add .meal-slot-chip{padding:9px 12px;border-radius:99px;font-size:13px}
 .cardio-sug{width:100%;margin:10px 0 0}
 .vol-bar{display:flex}.vol-bar i{display:block;height:100%;flex:0 0 auto}.vol-row b small{font-size:10px;color:var(--mute);font-weight:600;margin-left:1px}
+
+/* V38 — saisie nutrition personnalisée simplifiée */
+#meal-entry .more-opts>summary{color:var(--b);font-weight:750;font-size:13px;padding:14px 0}
+#mealForm{display:grid;gap:10px}
+#mealForm .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0}
+#mealForm label{display:grid;gap:5px;min-width:0;font-size:12px;color:var(--mute);font-weight:650}
+#mealForm input,#mealForm select{width:100%;min-width:0}
+#mealForm .nutrition-hint{line-height:1.45;margin:0;padding:9px 10px;border-radius:10px;background:var(--surface-2)}
+@media(max-width:380px){#mealForm .row{gap:7px}#mealForm label{font-size:11px}}
